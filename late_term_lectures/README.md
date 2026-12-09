@@ -11,6 +11,10 @@ Additional decks, labs and workbooks from the second half of the course (Weeks 1
 | [`HMM_Finance_Labs_EN_II.pdf`](HMM_Finance_Labs_EN_II.pdf) | Hidden Markov models in finance — five labs | 68 |
 | [`W12_Shocks_and_Mean_Reversion_Deck_EN.pdf`](W12_Shocks_and_Mean_Reversion_Deck_EN.pdf) | Week 12 · Shocks and mean reversion — Brownian motion, OU process | 28 |
 | [`W13_Short_Rates_and_Bond_Pricing_Deck_EN.pdf`](W13_Short_Rates_and_Bond_Pricing_Deck_EN.pdf) | Week 13 · Short rates and bond pricing — Vasicek, CIR | 30 |
+| [`W13_GDP_Nowcasting_Intro_EN.pdf`](W13_GDP_Nowcasting_Intro_EN.pdf) | Week 13 · Nowcasting current-quarter GDP — a Bank of Korea paper (Yi, Choi and Kim, 2022): dynamic factor model, news decomposition, LSTM, Claude Code lab | 54 |
+| [`W13_GDP_Nowcasting_Intro_KR.pdf`](W13_GDP_Nowcasting_Intro_KR.pdf) | Week 13 · Nowcasting current-quarter GDP (Korean) | 54 |
+| [`W13_GDP_Nowcasting_Workbook_EN.pdf`](W13_GDP_Nowcasting_Workbook_EN.pdf) | Week 13 · GDP nowcasting by hand — eight problems | 19 |
+| [`W13_GDP_Nowcasting_Workbook_KR.pdf`](W13_GDP_Nowcasting_Workbook_KR.pdf) | Week 13 · GDP nowcasting by hand (Korean) | 19 |
 | [`Bayesian_Time_Series_Summary_BJ_EN.pdf`](Bayesian_Time_Series_Summary_BJ_EN.pdf) | Bayesian time series — from AR models to Bayesian forecasting | 62 |
 | [`Bayesian_Time_Series_Workbook_BJ_EN.pdf`](Bayesian_Time_Series_Workbook_BJ_EN.pdf) | Bayesian time series — seventeen hand calculations | 28 |
 | [`Causality_Finance_Deck_EN.pdf`](Causality_Finance_Deck_EN.pdf) | Causal inference and finance | 84 |
