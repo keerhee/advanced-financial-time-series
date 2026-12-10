@@ -26,3 +26,5 @@ Additional decks, labs and workbooks from the second half of the course (Weeks 1
 | [`W16-2_MC_vs_GAN_Workbook_EN.pdf`](W16-2_MC_vs_GAN_Workbook_EN.pdf) | Week 16-2 · Monte Carlo and GAN — hand-calculation workbook | 18 |
 | [`W16-2_MC_vs_GAN_Workbook_KR.pdf`](W16-2_MC_vs_GAN_Workbook_KR.pdf) | Week 16-2 · Monte Carlo and GAN — hand-calculation workbook (Korean) | 18 |
 | [`W16-2_MC_vs_GAN_TimeSeries_Extension_EN.pdf`](W16-2_MC_vs_GAN_TimeSeries_Extension_EN.pdf) | Week 16-2 · Extension — time-series GANs that learn autocorrelation, volatility clustering and the leverage effect (conditional, GARCH and TCN generators; VaR backtest) | 23 |
+| [`W16-3_Quant_Industry_Market_Structure_EN.pdf`](W16-3_Quant_Industry_Market_Structure_EN.pdf) | Week 16-3 · The Quant Industry and Market Structure | 49 |
+| [`W16-4_Quant_Career_EN.pdf`](W16-4_Quant_Career_EN.pdf) | Week 16-4 · Quant Careers: Hiring, Interviews and the Korean Market | 50 |
